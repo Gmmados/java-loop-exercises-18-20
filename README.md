@@ -1,7 +1,5 @@
 # Java Loop Exercises 18–20
 
-University assignment solutions for three Java loop exercises.
-
 **Roll Number:** 202510441
 
 ## Exercises
@@ -15,7 +13,6 @@ University assignment solutions for three Java loop exercises.
 Each folder contains a standalone `Main.java`. For example, to run exercise 18 from the repository root:
 
 ```bash
-cd exercise-18
 javac Main.java
 java Main
 ```
